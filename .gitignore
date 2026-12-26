@@ -1,0 +1,15 @@
+.venv/
+.runtime/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+dist/
+build/
+.claude/
+
+relay/node_modules/
+relay/.wrangler/
+relay/.dev.vars
+relay/.env*
+.wrangler/
